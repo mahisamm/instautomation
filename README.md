@@ -363,7 +363,7 @@ python -c "from src.content_analyzer import smoke; print(smoke())"
 
 ### Phase 6 — First end-to-end run
 
-1. Drop a `.jpg` and an optional `brief.txt` into the Drive folder `YOUR_DRIVE_FOLDER_ID`.
+1. Drop a `.jpg` and an optional `brief.txt` into the Drive folder (ID configured in `.env`).
 2. Run:
 
 ```powershell
@@ -434,7 +434,7 @@ META_APP_ID=...
 META_APP_SECRET=...
 
 # Twilio
-TWILIO_ACCOUNT_SID=ACxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+TWILIO_ACCOUNT_SID=ACxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 TWILIO_AUTH_TOKEN=                # set after rotation
 TWILIO_WHATSAPP_FROM=whatsapp:+14155238886
 CREATOR_WHATSAPP_TO=whatsapp:+918096267553
