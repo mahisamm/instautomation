@@ -1,0 +1,33 @@
+# Non-secret runtime configuration. Secrets live in .env.
+poll_interval_seconds: 300
+niche: "handmade-fashion"
+brand_voice: "warm, confident, india-first"
+default_cta: "DM to order — link in bio."
+hashtag_count: 18
+
+posting:
+  min_hours_ahead: 1
+  max_hours_ahead: 48
+  blackout_hours: [0, 1, 2, 3, 4, 5]
+  timezone: "Asia/Kolkata"
+
+ai:
+  vision_model: "claude-sonnet-4-6"
+  text_model: "claude-sonnet-4-6"
+  max_tokens: 1024
+  max_concurrency: 2
+
+approval:
+  retry_after_minutes: 60
+  auto_cancel_after_hours: 24
+
+limits:
+  max_posts_per_day: 3
+  min_hours_between_posts: 3
+
+trend_research:
+  enabled: true
+  sources:
+    - "serpapi"
+    - "apify"
+  cache_ttl_minutes: 360
